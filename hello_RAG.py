@@ -19,4 +19,10 @@ response = ollama.chat(
     messages = [{"role": "user", "content" : prompt}],
 )
 
+print(response)
+print("-" * 40)
+print(response["message"])
+print("-" * 40)
+print(response["message"]["content"])
+
 print(response["message"]["content"])
